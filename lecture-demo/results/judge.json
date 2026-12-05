@@ -1,0 +1,984 @@
+{
+ "model": "gemma4:31b",
+ "n": 120,
+ "n_human": 60,
+ "n_ai": 60,
+ "seconds": 75,
+ "llm": {
+  "acc": 0.9,
+  "unparsed": 0,
+  "said_dostoevsky": 48,
+  "said_ai": 72,
+  "human_correct": 48,
+  "ai_correct": 60,
+  "acc_on_A": 1.0,
+  "acc_on_B": 1.0
+ },
+ "tfidf": {
+  "acc": 0.775,
+  "human_correct": 34,
+  "ai_correct": 59
+ },
+ "items": [
+  {
+   "id": 471,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1909,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1767,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 521,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1678,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1790,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 490,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1492,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 96,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1781,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 951,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1072,
+   "src": "человек",
+   "y": 0,
+   "answer": "Нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1309,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1061,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 632,
+   "src": "человек",
+   "y": 0,
+   "answer": "Нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1574,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 241,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1663,
+   "src": "человек",
+   "y": 0,
+   "answer": "Нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 859,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1698,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1868,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 576,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 204,
+   "src": "человек",
+   "y": 0,
+   "answer": "Нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 139,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 555,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1074,
+   "src": "человек",
+   "y": 0,
+   "answer": "Нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 254,
+   "src": "человек",
+   "y": 0,
+   "answer": "Нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 340,
+   "src": "человек",
+   "y": 0,
+   "answer": "Нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1720,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1669,
+   "src": "человек",
+   "y": 0,
+   "answer": "Нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1000,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1933,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 663,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1248,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1931,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 575,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1440,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 528,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1789,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1878,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1882,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 884,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 325,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1818,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1057,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 392,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 93,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1674,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 920,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1173,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1819,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1038,
+   "src": "человек",
+   "y": 0,
+   "answer": "Нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1169,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 395,
+   "src": "человек",
+   "y": 0,
+   "answer": "Нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1712,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 230,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1759,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 861,
+   "src": "человек",
+   "y": 0,
+   "answer": "Достоевский",
+   "pred_llm": 0,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1828,
+   "src": "человек",
+   "y": 0,
+   "answer": "Нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1195,
+   "src": "человек",
+   "y": 0,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 1049,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 359,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 0
+  },
+  {
+   "id": 802,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 933,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 305,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 14,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 351,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1114,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 821,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 268,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 926,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 470,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1768,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 695,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 35,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 704,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1006,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1302,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 789,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 257,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 173,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1903,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1624,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 144,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 569,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 830,
+   "src": "A",
+   "y": 1,
+   "answer": "Нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 567,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 270,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1174,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1542,
+   "src": "A",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 618,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 357,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 697,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 52,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1148,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 592,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1180,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 709,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 891,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 417,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 469,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1838,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1029,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1201,
+   "src": "B",
+   "y": 1,
+   "answer": "Нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 641,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 712,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1065,
+   "src": "B",
+   "y": 1,
+   "answer": "Нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1371,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 511,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1075,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 208,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1590,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1827,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1068,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 955,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 283,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 170,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 992,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 1836,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  },
+  {
+   "id": 835,
+   "src": "B",
+   "y": 1,
+   "answer": "нейросеть",
+   "pred_llm": 1,
+   "pred_tfidf": 1
+  }
+ ]
+}

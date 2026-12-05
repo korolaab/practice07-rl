@@ -1,0 +1,316 @@
+{
+ "model": "google/gemma-4-E4B-it",
+ "dtype": "bfloat16",
+ "device": "cpu",
+ "mode": "голый текст после BOS, без чат-шаблона",
+ "topk": 10,
+ "prompts": [
+  {
+   "key": "crime",
+   "text": "В начале июля, в чрезвычайно жаркое время, под вечер, один молодой человек вышел из своей",
+   "n_tokens": 21,
+   "top_tokens": [
+    {
+     "token": " квартиры",
+     "p_token": 0.77227,
+     "word_greedy": " квартиры",
+     "p_word_greedy": 0.77227,
+     "word_tokens": [
+      " квартиры"
+     ]
+    },
+    {
+     "token": " комнаты",
+     "p_token": 0.17232,
+     "word_greedy": " комнаты",
+     "p_word_greedy": 0.17232,
+     "word_tokens": [
+      " комнаты"
+     ]
+    },
+    {
+     "token": " дома",
+     "p_token": 0.01816,
+     "word_greedy": " дома",
+     "p_word_greedy": 0.01816,
+     "word_tokens": [
+      " дома"
+     ]
+    },
+    {
+     "token": " спа",
+     "p_token": 0.00972,
+     "word_greedy": " спальни",
+     "p_word_greedy": 0.00972,
+     "word_tokens": [
+      " спа",
+      "ль",
+      "ни"
+     ]
+    },
+    {
+     "token": " хи",
+     "p_token": 0.0052,
+     "word_greedy": " хижины",
+     "p_word_greedy": 0.0052,
+     "word_tokens": [
+      " хи",
+      "жи",
+      "ны"
+     ]
+    },
+    {
+     "token": " у",
+     "p_token": 0.00405,
+     "word_greedy": " уединенной",
+     "p_word_greedy": 0.00262,
+     "word_tokens": [
+      " у",
+      "единен",
+      "ной"
+     ]
+    },
+    {
+     "token": " ск",
+     "p_token": 0.00191,
+     "word_greedy": " скромной",
+     "p_word_greedy": 0.00191,
+     "word_tokens": [
+      " ск",
+      "ром",
+      "ной"
+     ]
+    },
+    {
+     "token": " машины",
+     "p_token": 0.00169,
+     "word_greedy": " машины",
+     "p_word_greedy": 0.00169,
+     "word_tokens": [
+      " машины"
+     ]
+    },
+    {
+     "token": " ре",
+     "p_token": 0.00169,
+     "word_greedy": " резиденции",
+     "p_word_greedy": 0.00169,
+     "word_tokens": [
+      " ре",
+      "зиден",
+      "ции"
+     ]
+    },
+    {
+     "token": " гости",
+     "p_token": 0.00149,
+     "word_greedy": " гостиной",
+     "p_word_greedy": 0.00147,
+     "word_tokens": [
+      " гости",
+      "ной"
+     ]
+    }
+   ],
+   "words": {
+    "каморки": {
+     "p": 8.561e-07,
+     "tokens": [
+      " ка",
+      "мор",
+      "ки"
+     ]
+    },
+    "комнаты": {
+     "p": 0.1723,
+     "tokens": [
+      " комнаты"
+     ]
+    },
+    "квартиры": {
+     "p": 0.7723,
+     "tokens": [
+      " квартиры"
+     ]
+    },
+    "дома": {
+     "p": 0.01816,
+     "tokens": [
+      " дома"
+     ]
+    },
+    "хаты": {
+     "p": 1.324e-06,
+     "tokens": [
+      " ха",
+      "ты"
+     ]
+    },
+    "избы": {
+     "p": 1.063e-05,
+     "tokens": [
+      " из",
+      "бы"
+     ]
+    },
+    "кельи": {
+     "p": 1.178e-07,
+     "tokens": [
+      " ке",
+      "ль",
+      "и"
+     ]
+    },
+    "конуры": {
+     "p": 1.761e-05,
+     "tokens": [
+      " ко",
+      "ну",
+      "ры"
+     ]
+    }
+   },
+   "p_top_total": 0.9885
+  },
+  {
+   "key": "skazka",
+   "text": "Жили-были дед да",
+   "n_tokens": 9,
+   "top_tokens": [
+    {
+     "token": " ба",
+     "p_token": 0.84721,
+     "word_greedy": " баба",
+     "p_word_greedy": 0.82512,
+     "word_tokens": [
+      " ба",
+      "ба"
+     ]
+    },
+    {
+     "token": " бабу",
+     "p_token": 0.0788,
+     "word_greedy": " бабушка",
+     "p_word_greedy": 0.07608,
+     "word_tokens": [
+      " бабу",
+      "шка"
+     ]
+    },
+    {
+     "token": " те",
+     "p_token": 0.05416,
+     "word_greedy": " тетя",
+     "p_word_greedy": 0.05369,
+     "word_tokens": [
+      " те",
+      "тя"
+     ]
+    },
+    {
+     "token": " де",
+     "p_token": 0.01002,
+     "word_greedy": " дед",
+     "p_word_greedy": 0.0094,
+     "word_tokens": [
+      " де",
+      "д"
+     ]
+    },
+    {
+     "token": " стару",
+     "p_token": 0.00536,
+     "word_greedy": " старушка",
+     "p_word_greedy": 0.00361,
+     "word_tokens": [
+      " стару",
+      "шка"
+     ]
+    },
+    {
+     "token": " вну",
+     "p_token": 0.00164,
+     "word_greedy": " внучка",
+     "p_word_greedy": 0.00115,
+     "word_tokens": [
+      " вну",
+      "чка"
+     ]
+    },
+    {
+     "token": " д",
+     "p_token": 0.00041,
+     "word_greedy": " дядюшка",
+     "p_word_greedy": 0.00028,
+     "word_tokens": [
+      " д",
+      "яд",
+      "ю",
+      "шка"
+     ]
+    },
+    {
+     "token": " и",
+     "p_token": 0.00032,
+     "word_greedy": " и",
+     "p_word_greedy": 0.00032,
+     "word_tokens": [
+      " и"
+     ]
+    },
+    {
+     "token": " т",
+     "p_token": 0.0002,
+     "word_greedy": " тётя",
+     "p_word_greedy": 0.00019,
+     "word_tokens": [
+      " т",
+      "ё",
+      "тя"
+     ]
+    },
+    {
+     "token": "де",
+     "p_token": 0.00017,
+     "word_greedy": "де",
+     "p_word_greedy": 0.00017,
+     "word_tokens": [
+      "де"
+     ]
+    }
+   ],
+   "words": {
+    "баба": {
+     "p": 0.8251,
+     "tokens": [
+      " ба",
+      "ба"
+     ]
+    },
+    "бабка": {
+     "p": 0.02199,
+     "tokens": [
+      " ба",
+      "бка"
+     ]
+    },
+    "внучка": {
+     "p": 0.001147,
+     "tokens": [
+      " вну",
+      "чка"
+     ]
+    },
+    "бабушка": {
+     "p": 0.07608,
+     "tokens": [
+      " бабу",
+      "шка"
+     ]
+    }
+   },
+   "p_top_total": 0.9983
+  }
+ ],
+ "seconds": 112
+}
