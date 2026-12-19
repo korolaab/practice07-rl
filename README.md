@@ -212,3 +212,8 @@ lecture-demo/   демо с лекции 7
 - Модель — Gemma 4 E2B ([условия Gemma](https://ai.google.dev/gemma/terms)), копия `unsloth/gemma-4-E2B-it`.
 - Библиотеки: Unsloth, TRL, Transformers, PEFT, scikit-learn.
 - Методические указания — в курсе Moodle.
+
+## Лицензия
+
+[MIT](LICENSE): код, блокноты, рисунки и тексты можно брать и менять, сохранив строку об авторстве.
+Тексты Достоевского — общественное достояние. Адаптер на Hugging Face подчиняется [условиям Gemma](https://ai.google.dev/gemma/terms).
